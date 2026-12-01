@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: monday-party-globals
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: DELUXE_KEY
+        value: dlx_7Qm2vX9pK4tR8wZ1nB6s
+      - key: PARTY_MAX_MEMBERS
+        value: "16"
